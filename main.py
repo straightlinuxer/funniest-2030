@@ -3,8 +3,8 @@
 from pathlib import Path
 
 LINE = (
-    "By 2030, my car will drive me home, my oven will cook dinner, "
-    "and I'll still be asked to take out the trash."
+    "In 2030, my robot vacuum will have mapped every corner of the house "
+    "— except wherever the Lego is."
 )
 
 
